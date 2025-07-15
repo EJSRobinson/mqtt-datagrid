@@ -37,6 +37,11 @@ void setup() {
   Serial.begin(115200);
   delay(1000);
 
+  panelRotations[0] = ROT_0;
+  panelRotations[1] = ROT_270;
+  panelRotations[2] = ROT_90;
+  panelRotations[3] = ROT_180;
+
   // Initialize LEDs
   FastLED.addLeds<LED_TYPE, DATA_PIN_1, COLOR_ORDER>(leds[0], NUM_LEDS_PER_PANEL);
   FastLED.addLeds<LED_TYPE, DATA_PIN_2, COLOR_ORDER>(leds[1], NUM_LEDS_PER_PANEL);
